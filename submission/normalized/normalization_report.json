@@ -57,12 +57,12 @@
   },
   "tool": "dms_lab 1.1.0",
   "guideline_version": "dms-lab-v1.1",
-  "config": "D:\\06-Learning\\AIA-VINGROUP\\learning\\day21\\K5-Track2-Day21-DMS\\config\\lab.yaml",
+  "config": "/home/runner/work/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/config/lab.yaml",
   "schema_sha256": {
     "taxonomy": "fc5e00b931a45aa2199c5e158bd8734f415e50337c225bab0ca303db5dc906aa",
     "skeleton": "2432717682291199c4ccca8267427db2965f23f8a93298f582e71913e861c40f"
   },
-  "manifest_dir": "D:\\06-Learning\\AIA-VINGROUP\\learning\\day21\\K5-Track2-Day21-DMS\\submission\\manifest",
+  "manifest_dir": "/home/runner/work/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/submission/manifest",
   "manifest_sha256": {
     "clips.csv": "1cd8a9d3deb2aafb4f824fced733ccd016876136869fb5a1b53158a1823c6c28",
     "frame_map.csv": "371c364ac531ec5f0fb8021ae2a113b95c12b81e9efdcb9a66b065297bac98e0",

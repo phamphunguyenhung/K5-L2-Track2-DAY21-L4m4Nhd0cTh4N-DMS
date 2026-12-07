@@ -1,6 +1,6 @@
 {
-  "reference": "D:\\06-Learning\\AIA-VINGROUP\\learning\\day21\\K5-Track2-Day21-DMS\\submission\\normalized",
-  "prediction": "C:\\Users\\ppnh1\\AppData\\Local\\Temp\\tmp9ktoaecw\\norm_overlap",
+  "reference": "/home/runner/work/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/submission/normalized",
+  "prediction": "/tmp/tmpls7c_wg8/norm_overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {
