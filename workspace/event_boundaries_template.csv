@@ -1,0 +1,1 @@
+clip_id,event_id,event_type,observed_start_frame,observed_end_frame,start_time_ms,end_time_ms,observed_duration_ms,partial_start,partial_end,start_boundary_known,end_boundary_known,event_status,evidence_ref,review_reason
