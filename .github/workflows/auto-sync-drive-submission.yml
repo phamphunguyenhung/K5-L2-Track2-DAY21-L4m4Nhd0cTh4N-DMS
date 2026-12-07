@@ -29,7 +29,7 @@ jobs:
       - name: Download latest CVAT ZIPs from Google Drive
         run: |
           mkdir -p /tmp/drive_sync
-          gdown --folder "https://drive.google.com/drive/folders/1Jru6eXhrLYw8BO1Uz25fVzTFQBme-pbn" -O /tmp/drive_sync --remaining-ok
+          gdown --folder "https://drive.google.com/drive/folders/1Jru6eXhrLYw8BO1Uz25fVzTFQBme-pbn" -O /tmp/drive_sync
 
       - name: Sanitize, normalize, check, compare & update submission
         run: |
