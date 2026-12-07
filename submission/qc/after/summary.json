@@ -29,17 +29,17 @@
       "VISIBILITY_MIN"
     ],
     "guideline_version": "dms-lab-v1.1",
-    "annotation_version": "59ffac1cad30,677b6540e4f9,711d70b8f4b4,a371638a6860,cbb0045ada14,cdc74a37f36a",
+    "annotation_version": "59ffac1cad30,677b6540e4f9,711d70b8f4b4,cbb0045ada14,cdc74a37f36a,fc7b56d8f11d",
     "by_modality": {
-      "simulated_gray": 4,
+      "simulated_gray": 1,
       "synthetic_rgb": 3,
-      "n/a": 1
+      "n/a": 8
     },
     "by_scenario": {
-      "distraction": 4,
+      "distraction": 1,
       "fatigue": 1,
       "occlusion": 2,
-      "n/a": 1
+      "n/a": 8
     },
     "by_annotator": "n/a (set annotator_id in assignments.csv)"
   },
@@ -55,48 +55,48 @@
     "landmark_faces": 12,
     "landmark_points": 600
   },
-  "flags_total": 8,
+  "flags_total": 12,
   "by_severity": {
     "blocker": 0,
-    "error": 4,
-    "review": 4
+    "error": 0,
+    "review": 12
   },
   "by_rule": {
-    "BAD_GROUP": 4,
     "EVENT_DURATION": 2,
+    "OUTSIDE_REASON": 4,
     "REVIEW_FLAG": 1,
-    "VISIBILITY_MIN": 1
+    "VISIBILITY_MIN": 5
   },
   "by_rule_severity": {
-    "BAD_GROUP": {
-      "error": 4
-    },
     "EVENT_DURATION": {
       "review": 2
+    },
+    "OUTSIDE_REASON": {
+      "review": 4
     },
     "REVIEW_FLAG": {
       "review": 1
     },
     "VISIBILITY_MIN": {
-      "review": 1
+      "review": 5
     }
   },
   "by_clip": {
     "g03-c1": 1,
-    "g03-c2": 4,
-    "g03-c2r": 1,
+    "g03-c2": 1,
+    "g03-c2r": 8,
     "g03-c3": 2
   },
   "by_modality": {
-    "simulated_gray": 4,
+    "simulated_gray": 1,
     "synthetic_rgb": 3,
-    "n/a": 1
+    "n/a": 8
   },
   "by_scenario": {
-    "distraction": 4,
+    "distraction": 1,
     "fatigue": 1,
     "occlusion": 2,
-    "n/a": 1
+    "n/a": 8
   },
   "confirmed_errors": 0,
   "blockers": 0,

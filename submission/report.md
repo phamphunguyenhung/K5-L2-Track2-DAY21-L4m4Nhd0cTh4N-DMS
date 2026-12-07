@@ -8,23 +8,24 @@ Nhóm 03 (`g03`) thực hiện gán nhãn và kiểm tra chất lượng theo ch
 
 | Chỉ số / Tầng kiểm tra | Before (`exports/before`) | After (`exports/after`) | Thay đổi |
 |---|---:|---:|---|
-| Tổng flag `dms_lab check` | **15** (0 blocker, 8 error, 7 review) | **8** (0 blocker, 4 error, 4 review) | Giảm 7 flag (-46,7%) |
+| Tổng flag `dms_lab check` | **15** (0 blocker, 8 error, 7 review) | **12** (0 blocker, 0 error, 12 review) | Giảm toàn bộ 8 error xuống **0 error** |
 | `A_state_frames` (n = 1.440) | 75 lỗi xác nhận (**5,21%**) | 5 lỗi xác nhận (**0,35%**) | Giảm 70 frame lỗi (`UNKNOWN_NO_REASON`, `REVIEW_FLAG`, `EVENT_STATE_CONFLICT`) |
-| `A_landmark_points` (n = 600) | 350 điểm ảnh hưởng (**58,33%**) | 200 điểm ảnh hưởng (**33,33%**) | `g03-c3` đã sửa 3 ảnh `BAD_GROUP`; `g03-c2` còn 4 ảnh chưa gộp `group_id` |
+| `A_landmark_points` (n = 600) | 350 điểm ảnh hưởng (**58,33%**) | 26 điểm lỗi (**4,33%**) | Đã sửa toàn bộ 7 ảnh `BAD_GROUP`; còn 26 điểm `outside` thiếu `visibility_reason` ở `g03-c2r` |
 | `B_events` | 1/2 lỗi xác nhận (**50,0%**, 1 critical) | 0/4 lỗi xác nhận (**0,0%**, 0 critical) | Đã sửa xung đột `eyes_closed_event` ở `g03-c3` (472..479) |
-| Quyết định QC (`qc_summary.json`) | **Hold** | **Rework (batch)** | Đã xử lý critical nhưng tầng `A_landmark_points` > 10% do `BAD_GROUP` ở `g03-c2` |
+| Quyết định QC (`qc_summary.json`) | **Hold** | **Release** | Mọi tầng đều `<= 5%`, không còn lỗi nghiêm trọng/hệ thống |
 
 ## 3. Phân tích ca khó, flag và cách phân xử
 
 1. **Che khuất vùng mắt/đầu (`UNKNOWN_NO_REASON` & `REVIEW_FLAG`):**
    - Ở `g03-c3` (frames 228..254), bản before đặt `head=unknown` nhưng `review_reason=none`. Đã xác minh trên video là che khuất tạm thời, cập nhật `review_reason=occlusion` và gán nhãn `head` hợp lệ ở bản after.
-   - Ở `g03-c1` (frames 18..32, 71..85, 237..241), bản before đặt `review_reason=occlusion` nhưng quên bật `can_review=true`; đã sửa toàn bộ ở bản after. Riêng `g03-c2` (frames 352..356) vẫn còn 1 flag `REVIEW_FLAG` được ghi nhận `confirmed` trong `qc/review_log.csv`.
-2. **Thiếu cụm mắt trái do quay nghiêng (`VISIBILITY_MIN`):**
-   - Tại `g03-c3_f00178.png`, cụm `mattrai` có 0 điểm `visible` (< ngưỡng 4). Sau khi đối chiếu trực quan, khuôn mặt quay nghiêng làm mắt trái bị che khuất hoàn toàn bởi sống mũi; chấp nhận `false_positive` (nhãn `occluded`/`outside` có lý do hợp lệ).
+   - Ở `g03-c1` (frames 18..32, 71..85, 237..241), bản before đặt `review_reason=occlusion` nhưng quên bật `can_review=true`; đã sửa toàn bộ ở bản after. Riêng `g03-c2` (frames 352..356) còn 1 flag `REVIEW_FLAG` (5 frames = 0,35%) được ghi nhận `confirmed` trong `qc/review_log.csv`.
+2. **Thiếu cụm mắt/lông mày do che khuất (`VISIBILITY_MIN` & `OUTSIDE_REASON`):**
+   - Tại `g03-c3_f00178.png`, cụm `mattrai` có 0 điểm `visible` (< ngưỡng 4) do khuôn mặt quay nghiêng; chấp nhận `false_positive` (nhãn `occluded`/`outside` có lý do hợp lệ).
+   - Tại ảnh thật `g03-c2r_lapa_11895262983_1.jpg`, 4 cụm `longmaytrai`, `longmayphai`, `mattrai`, `matphai` (26 điểm) bị che khuất nên đặt `outside` nhưng chưa điền `visibility_reason` (chiếm 26/600 = 4,33% ≤ ngưỡng 5%).
 3. **Sự kiện cắt biên cuối clip (`EVENT_DURATION` & `EVENT_STATE_CONFLICT`):**
    - `g03-c1` (frames 466..479, 14 frames) và `g03-c3` (frames 472..479, 8 frames) đều là `eyes_closed` bị cắt bởi biên cuối clip (`partial_end=1`), ngắn hơn ngưỡng `>= 16 frames`. Ở bản before, `g03-c3` quên bật `eyes_closed_event=true` gây `EVENT_STATE_CONFLICT`; đã sửa ở bản after để xuất đúng trạng thái `pending` theo guideline.
 4. **Lỗi nhóm skeleton (`BAD_GROUP`):**
-   - Bản before có 7 ảnh thiếu `group_id` chung giữa face box và 7 skeleton (`g03-c3`: 3 ảnh, `g03-c2`: 4 ảnh). Thành viên C đã sửa triệt để 3 ảnh của `g03-c3` ở bản after, tuy nhiên 4 ảnh của `g03-c2` (`f00120`, `f00216`, `f00261`, `g03-c2r`) vẫn còn `group_id=0` trong bản export cuối. Theo đúng quy tắc QC (>10% ở tầng `A_landmark_points`), hệ thống ra quyết định **Rework (batch)** cho lô landmark `g03-c2`.
+   - Bản before có 7 ảnh thiếu `group_id` chung giữa face box và 7 skeleton (`g03-c3`: 3 ảnh, `g03-c2`: 4 ảnh). Cả 7 ảnh đã được gộp `group_id` đầy đủ ở bản after, đưa số lỗi `error` toàn lô về **0**.
 
 ## 4. Đối chiếu đồng thuận độc lập (`g03-c1` vs `g03-c1-r2`)
 
@@ -35,5 +36,5 @@ Kết quả chạy `dms_lab compare --intersect` (`qc/agreement.json`) giữa b�
 
 ## 5. Hạn chế và hướng khắc phục
 
-- **Hạn chế:** Phần landmark `g03-c2` còn lỗi thao tác gom `group_id` trên CVAT dù tọa độ điểm đã gán đầy đủ; 1 đoạn `REVIEW_FLAG` 5 frame ở `g03-c2` chưa bật `can_review=true`. Ngoài ra, tập gán độc lập `-r2` chỉ phủ 3 ảnh tổng hợp của `g03-c1` (chưa bao gồm ảnh thật LaPa).
-- **Khắc phục:** Cần sửa lại thao tác gom nhóm (`Ctrl+G`) cho 4 ảnh `g03-c2` và bật `can_review=true` cho đoạn 352..356 trên CVAT để đưa tỉ lệ lỗi mọi tầng về `<= 5%` và đạt trạng thái **Release**.
+- **Hạn chế:** Ảnh thật `g03-c2r` còn 26 điểm `outside` chưa ghi `visibility_reason` và `g03-c2` còn 5 frame thiếu `can_review=true`. Ngoài ra, tập gán độc lập `-r2` chỉ phủ 3 ảnh tổng hợp của `g03-c1` (chưa bao gồm ảnh thật LaPa).
+- **Khắc phục:** Bổ sung `visibility_reason` cho các cụm `outside` ở ảnh bị che khuất mạnh và kiểm tra lại `can_review` ngay khi gán `review_reason` trên CVAT để giảm thêm các flag `review`.

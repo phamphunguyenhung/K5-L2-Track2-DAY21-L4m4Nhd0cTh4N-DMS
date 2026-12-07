@@ -203,3 +203,9 @@ Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
 - `python -m pytest -q`: 84 passed, 1 skipped (live CVAT test).
 - `python -m dms_lab demo rehearse --mode offline`: PASS.
 - `submission/` built from 14 sanitized annotations-only CVAT ZIPs (`6 before`, `6 after`, `2 overlap -r2`), `normalize`, `check`, `compare --intersect`, and `qc` (`before=Hold`, `after=Rework (batch)`).
+
+### Re-verify after grouping `g03-c2` landmarks (2026-12-07 22:36 UTC+7)
+- `submission/exports/after/day21-g03-landmark-g03-c2.zip`: grouped face box + 7 skeletons (`group_id=1..4`).
+- `dms_lab check` (`after`): 12 flags (`0 blocker, 0 error, 12 review`).
+- `dms_lab qc`: `before=Hold`, `after=Release` (`A_state_frames`: 5/1440 = 0.35%, `A_landmark_points`: 26/600 = 4.33%, `B_events`: 0/4 = 0.0%).
+- `python -m pytest -q`: 84 passed, 1 skipped; `demo rehearse --mode offline`: PASS.
