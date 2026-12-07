@@ -196,3 +196,10 @@ review_log statuses, one root cause → several flags, link caveat) and ends wit
 at in CVAT, usual fix) for the rules present. Every rule in `RULES` has help text (unit test). Rendered from
 `demo rehearse --mode offline` and checked in headless Chrome; samples in `examples/demo_offline/report_*.html`.
 Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
+
+## Nhóm 03 (g03) Submission Verification (2026-12-07 22:32 UTC+7)
+
+- `python -m dms_lab preflight --cvat off`: 24 checks, 0 FAIL, 0 WARN.
+- `python -m pytest -q`: 84 passed, 1 skipped (live CVAT test).
+- `python -m dms_lab demo rehearse --mode offline`: PASS.
+- `submission/` built from 14 sanitized annotations-only CVAT ZIPs (`6 before`, `6 after`, `2 overlap -r2`), `normalize`, `check`, `compare --intersect`, and `qc` (`before=Hold`, `after=Rework (batch)`).

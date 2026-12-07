@@ -1,0 +1,48 @@
+{
+  "before": {
+    "decision": "Hold",
+    "reasons": [
+      "critical issue not yet adjudicated"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1440,
+        "confirmed_errors": 75,
+        "rate": 0.052083333333333336
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 350,
+        "rate": 0.5833333333333334
+      },
+      "B_events": {
+        "n": 2,
+        "confirmed_errors": 1,
+        "rate": 0.5
+      }
+    }
+  },
+  "after": {
+    "decision": "Rework (batch)",
+    "reasons": [
+      "error rate > 10% in layer(s) ['A_landmark_points']"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1440,
+        "confirmed_errors": 5,
+        "rate": 0.003472222222222222
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 200,
+        "rate": 0.3333333333333333
+      },
+      "B_events": {
+        "n": 4,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      }
+    }
+  }
+}

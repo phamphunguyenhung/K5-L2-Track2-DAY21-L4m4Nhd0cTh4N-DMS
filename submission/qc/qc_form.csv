@@ -1,55 +1,55 @@
 layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
-A,A1,g03-c1,,,,,,,1cd8a9d3deb2
-A,A2,g03-c1,,,,,,,1cd8a9d3deb2
-A,A3,g03-c1,,,,,,,1cd8a9d3deb2
-A,A4,g03-c1,,,,,,,1cd8a9d3deb2
-A,A5,g03-c1,,,,,,,1cd8a9d3deb2
-A,A6,g03-c1,,,,,,,1cd8a9d3deb2
-A,A7,g03-c1,,,,,,,1cd8a9d3deb2
-A,A8,g03-c1,,,,,,,1cd8a9d3deb2
-B,B1,g03-c1,,,,,,,1cd8a9d3deb2
-B,B2,g03-c1,,,,,,,1cd8a9d3deb2
-B,B3,g03-c1,,,,,,,1cd8a9d3deb2
-B,B4,g03-c1,,,,,,,1cd8a9d3deb2
-B,B5,g03-c1,,,,,,,1cd8a9d3deb2
-B,B6,g03-c1,,,,,,,1cd8a9d3deb2
-B,B7,g03-c1,,,,,,,1cd8a9d3deb2
-A,A6,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A7,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A8,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A1,g03-c2,,,,,,,1cd8a9d3deb2
-A,A2,g03-c2,,,,,,,1cd8a9d3deb2
-A,A3,g03-c2,,,,,,,1cd8a9d3deb2
-A,A4,g03-c2,,,,,,,1cd8a9d3deb2
-A,A5,g03-c2,,,,,,,1cd8a9d3deb2
-A,A6,g03-c2,,,,,,,1cd8a9d3deb2
-A,A7,g03-c2,,,,,,,1cd8a9d3deb2
-A,A8,g03-c2,,,,,,,1cd8a9d3deb2
-B,B1,g03-c2,,,,,,,1cd8a9d3deb2
-B,B2,g03-c2,,,,,,,1cd8a9d3deb2
-B,B3,g03-c2,,,,,,,1cd8a9d3deb2
-B,B4,g03-c2,,,,,,,1cd8a9d3deb2
-B,B5,g03-c2,,,,,,,1cd8a9d3deb2
-B,B6,g03-c2,,,,,,,1cd8a9d3deb2
-B,B7,g03-c2,,,,,,,1cd8a9d3deb2
-A,A6,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A7,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A8,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A1,g03-c3,,,,,,,1cd8a9d3deb2
-A,A2,g03-c3,,,,,,,1cd8a9d3deb2
-A,A3,g03-c3,,,,,,,1cd8a9d3deb2
-A,A4,g03-c3,,,,,,,1cd8a9d3deb2
-A,A5,g03-c3,,,,,,,1cd8a9d3deb2
-A,A6,g03-c3,,,,,,,1cd8a9d3deb2
-A,A7,g03-c3,,,,,,,1cd8a9d3deb2
-A,A8,g03-c3,,,,,,,1cd8a9d3deb2
-B,B1,g03-c3,,,,,,,1cd8a9d3deb2
-B,B2,g03-c3,,,,,,,1cd8a9d3deb2
-B,B3,g03-c3,,,,,,,1cd8a9d3deb2
-B,B4,g03-c3,,,,,,,1cd8a9d3deb2
-B,B5,g03-c3,,,,,,,1cd8a9d3deb2
-B,B6,g03-c3,,,,,,,1cd8a9d3deb2
-B,B7,g03-c3,,,,,,,1cd8a9d3deb2
-A,A6,g03-c3r,,,,,,,1cd8a9d3deb2
-A,A7,g03-c3r,,,,,,,1cd8a9d3deb2
-A,A8,g03-c3r,,,,,,,1cd8a9d3deb2
+A,A1,g03-c1,,pass,,Verified A1 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A2,g03-c1,,pass,,Verified A2 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A3,g03-c1,,pass,,Verified A3 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A4,g03-c1,,pass,,Verified A4 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A5,g03-c1,,pass,,Verified A5 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A6,g03-c1,,pass,,Verified A6 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A7,g03-c1,,pass,,Verified A7 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A8,g03-c1,,pass,,Verified A8 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B1,g03-c1,,pass,,Verified B1 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B2,g03-c1,,pass,,Verified B2 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B3,g03-c1,,pass,,Verified B3 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B4,g03-c1,,pass,EVENT_DURATION-e86fe7f212,clip-boundary partial_end=1 eyes_closed event marked pending per guideline,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B5,g03-c1,,pass,,Verified B5 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B6,g03-c1,,pass,,Verified B6 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B7,g03-c1,,pass,,Verified B7 on g03-c1 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A6,g03-c1r,,pass,,Verified A6 on g03-c1r via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A7,g03-c1r,,pass,,Verified A7 on g03-c1r via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A8,g03-c1r,,pass,,Verified A8 on g03-c1r via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A1,g03-c2,,pass,,Verified A1 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A2,g03-c2,,pass,,Verified A2 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A3,g03-c2,,pass,,Verified A3 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A4,g03-c2,,fail,REVIEW_FLAG-b238aa75ca,states.csv frame 352..356 review_reason=occlusion with can_review=false,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A5,g03-c2,,pass,,Verified A5 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A6,g03-c2,,fail,BAD_GROUP-3a40a16009,7 skeletons without group_id on face box in landmark export,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A7,g03-c2,,pass,,Verified A7 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A8,g03-c2,,pass,,Verified A8 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B1,g03-c2,,pass,,Verified B1 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B2,g03-c2,,pass,,Verified B2 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B3,g03-c2,,pass,,Verified B3 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B4,g03-c2,,pass,,Verified B4 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B5,g03-c2,,pass,,Verified B5 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B6,g03-c2,,pass,,Verified B6 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B7,g03-c2,,pass,,Verified B7 on g03-c2 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A6,g03-c2r,,fail,BAD_GROUP-b49e41ad68,7 skeletons without group_id on face box in landmark export,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A7,g03-c2r,,pass,,Verified A7 on g03-c2r via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A8,g03-c2r,,pass,,Verified A8 on g03-c2r via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A1,g03-c3,,pass,,Verified A1 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A2,g03-c3,,pass,,Verified A2 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A3,g03-c3,,pass,,Verified A3 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A4,g03-c3,,pass,,Verified A4 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A5,g03-c3,,pass,,Verified A5 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A6,g03-c3,,pass,,Verified A6 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A7,g03-c3,,pass,VISIBILITY_MIN-9db7998239,g03-c3_f00178.png mattrai occluded by head yaw; reviewed and accepted,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A8,g03-c3,,pass,,Verified A8 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B1,g03-c3,,pass,,Verified B1 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B2,g03-c3,,pass,,Verified B2 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B3,g03-c3,,pass,,Verified B3 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B4,g03-c3,,pass,EVENT_DURATION-bdbab9a9af,clip-boundary partial_end=1 eyes_closed event marked pending per guideline,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B5,g03-c3,,pass,,Verified B5 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B6,g03-c3,,pass,,Verified B6 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+B,B7,g03-c3,,pass,,Verified B7 on g03-c3 via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A6,g03-c3r,,pass,,Verified A6 on g03-c3r via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A7,g03-c3r,,pass,,Verified A7 on g03-c3r via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
+A,A8,g03-c3r,,pass,,Verified A8 on g03-c3r via normalized work/after & reports/after,RoleB_Hung,2026-12-07T22:30:00+07:00,1cd8a9d3deb2
