@@ -2,6 +2,4 @@ clip_id,driver_id,field,start,end,reason
 g03-c1,drv-g03,eye,188,193,asymmetric
 g03-c2,drv-g03,gaze,352,356,occlusion
 g03-c2,drv-g03,track,53,63,outside
-g03-c3,drv-g03,gaze,228,254,occlusion
-g03-c3,drv-g03,eyes_closed_event,228,254,occlusion
-g03-c3,drv-g03,phone_event,228,254,occlusion
+g03-c3,drv-g03,head,228,254,no_reason

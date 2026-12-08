@@ -29,17 +29,17 @@
       "VISIBILITY_MIN"
     ],
     "guideline_version": "dms-lab-v1.1",
-    "annotation_version": "59ffac1cad30,677b6540e4f9,711d70b8f4b4,cbb0045ada14,cdc74a37f36a,fc7b56d8f11d",
+    "annotation_version": "677b6540e4f9,84d93020682e,a371638a6860,ba04b85d8783,cbb0045ada14,cdc74a37f36a",
     "by_modality": {
-      "simulated_gray": 1,
-      "synthetic_rgb": 3,
-      "n/a": 8
+      "synthetic_rgb": 6,
+      "simulated_gray": 4,
+      "n/a": 2
     },
     "by_scenario": {
-      "distraction": 1,
+      "occlusion": 5,
+      "distraction": 4,
       "fatigue": 1,
-      "occlusion": 2,
-      "n/a": 8
+      "n/a": 2
     },
     "by_annotator": "n/a (set annotator_id in assignments.csv)"
   },
@@ -48,9 +48,9 @@
     "state_frames": 1440,
     "state_frames_visible": 1429,
     "state_frames_unknown_any": 38,
-    "events": 4,
+    "events": 3,
     "events_confirmed": 2,
-    "events_pending": 2,
+    "events_pending": 1,
     "landmark_images": 12,
     "landmark_faces": 12,
     "landmark_points": 600
@@ -58,45 +58,54 @@
   "flags_total": 12,
   "by_severity": {
     "blocker": 0,
-    "error": 0,
-    "review": 12
+    "error": 8,
+    "review": 4
   },
   "by_rule": {
-    "EVENT_DURATION": 2,
-    "OUTSIDE_REASON": 4,
+    "BAD_GROUP": 7,
+    "EVENT_DURATION": 1,
+    "EVENT_STATE_CONFLICT": 1,
     "REVIEW_FLAG": 1,
-    "VISIBILITY_MIN": 5
+    "UNKNOWN_NO_REASON": 1,
+    "VISIBILITY_MIN": 1
   },
   "by_rule_severity": {
-    "EVENT_DURATION": {
-      "review": 2
+    "BAD_GROUP": {
+      "error": 7
     },
-    "OUTSIDE_REASON": {
-      "review": 4
+    "EVENT_DURATION": {
+      "review": 1
+    },
+    "EVENT_STATE_CONFLICT": {
+      "error": 1
     },
     "REVIEW_FLAG": {
       "review": 1
     },
+    "UNKNOWN_NO_REASON": {
+      "review": 1
+    },
     "VISIBILITY_MIN": {
-      "review": 5
+      "review": 1
     }
   },
   "by_clip": {
     "g03-c1": 1,
-    "g03-c2": 1,
-    "g03-c2r": 8,
-    "g03-c3": 2
+    "g03-c2": 4,
+    "g03-c2r": 1,
+    "g03-c3": 5,
+    "g03-c3r": 1
   },
   "by_modality": {
-    "simulated_gray": 1,
-    "synthetic_rgb": 3,
-    "n/a": 8
+    "synthetic_rgb": 6,
+    "simulated_gray": 4,
+    "n/a": 2
   },
   "by_scenario": {
-    "distraction": 1,
+    "occlusion": 5,
+    "distraction": 4,
     "fatigue": 1,
-    "occlusion": 2,
-    "n/a": 8
+    "n/a": 2
   },
   "confirmed_errors": 0,
   "blockers": 0,

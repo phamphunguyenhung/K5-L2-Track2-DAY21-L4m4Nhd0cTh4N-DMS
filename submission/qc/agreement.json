@@ -1,6 +1,6 @@
 {
-  "reference": "work/after",
-  "prediction": "work/overlap",
+  "reference": "/home/runner/work/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/submission/normalized",
+  "prediction": "/tmp/tmptaunxa9j/norm_overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {
@@ -244,7 +244,7 @@
     "coord_errors": 3,
     "point_errors": 3,
     "point_error_rate": 0.02,
-    "nme": 0.005425406633849239,
+    "nme": 0.0054254066338492385,
     "nme_n": 150,
     "status_confusion": {
       "visible->visible": 150

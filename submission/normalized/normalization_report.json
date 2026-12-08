@@ -98,12 +98,12 @@
   ],
   "tool": "dms_lab 1.1.0",
   "guideline_version": "dms-lab-v1.1",
-  "config": "D:\\06-Learning\\AIA-VINGROUP\\learning\\day21\\K5-Track2-Day21-DMS\\config\\lab.yaml",
+  "config": "/home/runner/work/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/config/lab.yaml",
   "schema_sha256": {
     "taxonomy": "fc5e00b931a45aa2199c5e158bd8734f415e50337c225bab0ca303db5dc906aa",
     "skeleton": "2432717682291199c4ccca8267427db2965f23f8a93298f582e71913e861c40f"
   },
-  "manifest_dir": "data\\manifests",
+  "manifest_dir": "/home/runner/work/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/submission/manifest",
   "manifest_sha256": {
     "clips.csv": "1cd8a9d3deb2aafb4f824fced733ccd016876136869fb5a1b53158a1823c6c28",
     "frame_map.csv": "371c364ac531ec5f0fb8021ae2a113b95c12b81e9efdcb9a66b065297bac98e0",
@@ -124,7 +124,7 @@
     },
     {
       "source": "day21-g03-landmark-g03-c2.zip!annotations.xml",
-      "sha256": "fc7b56d8f11d6ca61a374267df16dca53665f42eff2155a118181638c2e07033",
+      "sha256": "a371638a6860024046b0be41ec3a23ffdd947f105cd60d162d37377e95fdad44",
       "kind": "images",
       "task_id": 60,
       "job_id": null,
@@ -136,7 +136,7 @@
     },
     {
       "source": "day21-g03-landmark-g03-c3.zip!annotations.xml",
-      "sha256": "711d70b8f4b42fe5a3b7bdea05af0c21e64828eea556d44c3ff49c0fbd1a638c",
+      "sha256": "ba04b85d8783db4e392b3ef9b12e0f6f4a66ad08247943de042339f4ce1ef202",
       "kind": "images",
       "task_id": 38,
       "job_id": null,
@@ -172,7 +172,7 @@
     },
     {
       "source": "day21-g03-state-g03-c3.zip!annotations.xml",
-      "sha256": "59ffac1cad309b2b41db2ade1f52c464b104d443a381fcbcb91313121d7ab66c",
+      "sha256": "84d93020682efcd7f6fddc9b1c17f5ee12a0bd3f7ed2504ab02d39041e1857c1",
       "kind": "video",
       "task_id": 37,
       "job_id": null,
@@ -185,8 +185,8 @@
   ],
   "counts": {
     "states": 1440,
-    "events": 4,
-    "unknown": 6,
+    "events": 3,
+    "unknown": 4,
     "landmarks": 600,
     "faces": 12
   },
