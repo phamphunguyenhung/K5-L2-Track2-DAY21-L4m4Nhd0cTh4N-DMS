@@ -1,6 +1,6 @@
 {
   "reference": "/home/runner/work/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/K5-L2-Track2-DAY21-L4m4Nhd0cTh4N-DMS/submission/normalized",
-  "prediction": "/tmp/tmpc1lcko86/norm_overlap",
+  "prediction": "/tmp/tmpfoeqwp_r/norm_overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {
